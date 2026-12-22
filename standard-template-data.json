@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.17.0",
-    "generatedAt": "2026-12-22T02:08:53.707919326Z",
+    "version": "1.18.0",
+    "generatedAt": "2026-12-22T02:09:20.391857729Z",
     "templateType": "trip_d",
     "propertyId": "c01e8cd8-fb1b-4e71-b8e4-72f4541eb0b2",
     "homepageId": "7385a79b-3262-499d-a8f9-d6c1c2621420"
@@ -2059,7 +2059,6 @@
       "roomtypes": [
         {
           "id": "a4bcd50e-1fff-4b2a-bcb6-3e38baf359e4",
-          "name": "101호(오션뷰,독채,풀빌라)",
           "images": [
             {
               "id": "8a4c9850-71a1-4892-be95-3317bda30b19",
@@ -2210,7 +2209,6 @@
         },
         {
           "id": "5af723a8-2953-498a-98df-1facc7d0baca",
-          "name": "102호(오션뷰,독채,풀빌라)",
           "images": [
             {
               "id": "2fa8dd1e-f9bd-42fd-9f7c-f4286735e558",
@@ -2370,7 +2368,6 @@
         },
         {
           "id": "b6c4d5d9-bf74-4c85-a162-894b767daf68",
-          "name": "103호(오션뷰,독채,풀빌라)",
           "images": [
             {
               "id": "8dd08a93-a366-41cd-944d-bbdd45b5add6",
@@ -2521,7 +2518,6 @@
         },
         {
           "id": "cb762a31-56a5-49f3-9a95-3ab92d0f39ac",
-          "name": "104호(오션뷰,독채,풀빌라)",
           "images": [
             {
               "id": "01a142ad-6c2d-7c94-9ce0-de1a7434c450",
@@ -2690,7 +2686,6 @@
         },
         {
           "id": "5cfe6eeb-0a05-4f14-abd1-fb2f6a14bca4",
-          "name": "105호(오션뷰,독채,풀빌라)",
           "images": [
             {
               "id": "4a12f9d1-8bb2-47c8-b0fb-39f285aec47e",
